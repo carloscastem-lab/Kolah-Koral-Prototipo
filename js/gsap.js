@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (haciaDerecha) {
         pez1.animate([
           { transform: 'translate(0, 0) scaleX(1)' },
-          { transform: 'translate(110vw, -20vh) scaleX(1)' }
+          { transform: 'translate(110vw, -10vh) scaleX(1)' }
         ], { duration: duracion, fill: 'forwards', easing: 'ease-in-out' }).onfinish = () => {
           haciaDerecha = false;
           pez1.style.transform = 'scaleX(-1)';
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } else {
         pez1.animate([
           { transform: 'translate(110vw, 0) scaleX(-1)' },
-          { transform: 'translate(0, -10vh) scaleX(-1)' }
+          { transform: 'translate(0, -5vh) scaleX(-1)' }
         ], { duration: duracion, fill: 'forwards', easing: 'ease-in-out' }).onfinish = () => {
           haciaDerecha = true;
           pez1.style.transform = 'scaleX(1)';
@@ -150,4 +150,5 @@ document.addEventListener("DOMContentLoaded", () => {
       buzo2.style.transform = `translate(-50%, ${desplazamiento}px)`;
     });
   }
+
 });
