@@ -1,0 +1,895 @@
+@charset "utf-8";
+@view-transition {
+    navigation: auto; 
+}
+::view-transition-group(*) {
+    animation-duration: 1000ms; 
+}
+
+* {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.animaciones {
+	width: 100%;
+	height: 100%;
+	display: grid;
+	grid-template-columns: repeat(10,1fr);  
+	grid-template-rows: repeat(10,1fr); 
+	z-index: 7;
+	position: absolute;
+	overflow: hidden;
+}
+/*----------html 1---------*/
+#primer {
+	width: 100vw;
+	height: 400vh;
+	background-image: url(../img/fondo.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+/*----------html 1---------*/
+/*----------contactanos---------*/
+#social  {
+	width: 5vw;
+	height: 10vh;
+	float: left;
+	background-color: #412783;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	z-index: 10;
+	position: fixed;
+	top: 55%;
+	transition: transform 0.4s ease;
+}
+.fa-brands.fa-instagram {
+	text-align: center;
+	color: rgba(255,255,255,1.00);
+	font-size: 50px;
+	margin-top: 12px;
+	margin-left: 12px;
+}
+
+#social:hover {
+	transform: scale(1.05);
+}
+#contactanos {
+	width: 5vw;
+	height: 13vh;
+	transition: transform 0.4s ease;
+	z-index: 10;
+	position: fixed;
+	top: 83%;
+	left: 92%;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	flex-wrap: wrap;
+	
+}
+#contactanos:hover {
+	transform: scale(1.05);
+}
+.contacto_txt {
+	width: 11vw;
+	height: 2vh;
+	font-family: MuseoModerno;
+	color: #FFFFFF;
+	text-align: center;	
+	top: 25%;
+	z-index: 11;
+	position: absolute;
+	
+}
+.contac_us {
+	width: 11vw;
+	height: 13vh;
+}
+/*----------contactanos---------*/
+/*----------navegacion---------*/
+#buscar {
+	height: 30vh;
+	width: 100vw;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	position: sticky;
+	top: 10%;
+	z-index: 10;
+}
+
+#buscar .barra {
+	width: 20vw;
+	height: 20vh;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	position: relative;
+	transition: transform 0.4s ease;
+}
+#buscar .barra:hover {
+    transform: scale(1.05);
+	cursor: pointer;
+}
+
+.navegacion {
+	font-family: MuseoModerno;
+	color: #FFFFFF;
+	text-align: center;
+	font-size: x-small;
+	z-index: 11;
+	text-decoration: none;
+	position: absolute;
+    left: 40%;
+    top: 30%;
+}
+
+#second {
+	width: 8vw;
+	height: 15vh;
+	transition: transform 0.4s ease;
+}
+
+#logo {
+	width: 20vw;
+	height: 15vh;
+	transition: transform 0.4s ease;
+}
+#logo:hover {
+	transform: scale(1.05);
+	cursor: pointer;
+}
+
+#third   {
+	width: 8vw;
+	height: 15vh;
+	transition: transform 0.4s ease;
+}
+#buscar.scrolled {
+    height: 10vh;
+    justify-content: space-evenly;
+    top: 3%;
+    padding: 0 5vw;
+}
+#buscar.scrolled #second,
+#buscar.scrolled #third {
+    opacity: 0;
+    transform: scale(0.5);
+    pointer-events: none;
+}
+#buscar.scrolled .barra {
+    width: auto;
+    height: 100%;
+}
+#buscar.scrolled .barra:nth-child(2) {
+    order: 1;
+}
+#buscar.scrolled .barra:first-child {
+    order: 2;
+}
+#buscar.scrolled .barra:last-child {
+    order: 3;
+}
+#buscar.scrolled #logo {
+    width: 10vw;
+    height: auto;
+}
+
+#buscar.scrolled .navegacion {
+    font-size: 0.8rem;
+    left: 0;
+    top: 35%;
+    position: relative;
+}
+#buscar,
+#buscar .barra,
+#buscar img,
+#buscar .navegacion {
+    transition: all 0.5s ease-in-out;
+}
+#buscar.scrolled {
+    transition: all 0.6s ease-in-out;
+}
+
+#buscar.scrolled #second,
+#buscar.scrolled #third {
+    transition: all 0.5s ease-in-out;
+    opacity: 0;
+    transform: scale(0.3);
+}
+#buscar.scrolled #logo {
+    transition: all 0.6s cubic-bezier(.25,.46,.45,.94);
+}
+
+/*----------navegacion---------*/
+/*----------principal---------*/
+#primer main {
+	height: 100vh;
+	width: 100vw;
+	display: grid;
+	grid-template-columns: 20vw 60vw 20vw;
+	grid-template-rows: 20vh 60vh 20vh;
+}
+#primer main #concha {
+	grid-column: 2/3;
+	grid-row: 2/3;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+}
+#concha_3 {
+	width: 100%;
+	height: auto;
+	max-width: 30vw;
+	max-height: 60vh;
+	position: relative;
+	animation: flotar 16s ease-in-out infinite;
+}
+#botella_1 {
+	grid-column: 9/10;
+	grid-row: 2/4;
+	width: 10vw;
+	height: 18vh;
+	animation: flotar 6s ease-in-out infinite;
+}
+#lata_1 {
+	grid-column: 3/4;
+	grid-row: 4/5;
+	width: 12vw;
+	height: 18vh;
+	animation: flotar 8s ease-in-out infinite;
+}
+#pez_1_1 {
+	grid-column: 4/5;
+	grid-row: 7/8;
+	width: 8vw;
+	height: 14vh;
+	animation: flotar 4s ease-in-out infinite;
+}
+#pez_2_1 {
+	grid-column: 8/9;
+	grid-row: 4/5;
+	width: 8vw;
+	height: 14vh;
+	animation: flotar 9s ease-in-out infinite;
+}
+#rayamanta_1 {
+	grid-column: 9/11;
+	grid-row: 5/7;
+	width: 14vw;
+	height: 20vh;
+	animation: flotar 12s ease-in-out infinite;
+}
+
+#primer main #texto_concha {
+	grid-column: 2/3;
+	grid-row: 1/2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#texto_concha .intro_1 {
+	text-align: center;
+	font-family: Montserrat;
+	font-weight: bold;
+	font-size: 25px;
+	color: #342D60;
+	margin: 10px;
+}
+/*----------principal---------*/
+/*----------videopitch---------*/
+
+#primer #primera_2 {
+	height: 150vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+}
+
+#primer #primera_2 iframe {
+	width: 1100px; 
+	height: 600px;
+	margin: 30vh 0 0 0;
+}
+/*----------videopitch---------*/
+/*----------app---------*/
+#app {
+	margin-top: 20vh;
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+}
+#descarga {
+    width: 50vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;       
+    justify-content: center;      
+    align-items: center;          
+    gap: 5vh;                     
+    padding-left: 5vw;
+	z-index: 3;
+}
+
+.download {
+	height: 15vh;
+    width: 25vw;
+    display: block;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+.download:hover {
+	transform: scale(1.08);
+}
+#descarga_txt {
+	width: 50%;
+	height: 100%;
+}
+#desc_txt {
+	width: 40vw;
+	height: 30vh;
+	text-align: center;
+	font-family: Montserrat;
+	font-weight: bold;
+	font-size: 25px;
+	color: #ffffff;
+	margin-top: 45%;
+	padding-right: 30%;
+}
+#buzo {
+	grid-column: 9/11;
+	grid-row: 3/9;
+	height: 60vh;
+	width: 15vw;
+	animation: flotar 12s ease-in-out infinite;
+}
+/*----------html 2---------*/
+#segunda {
+	width: 100vw;
+	height: 400vh;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url(../img/fondo.png);
+}
+/*----------html 2---------*/
+/*----------Intro 2---------*/
+#segunda #intro {
+	width: 100vw;
+	height: 150vh;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+}
+#segunda #intro #texto_2 {
+	width: 35%;
+	height: 25%;
+	margin-top: 10%;
+}
+#texto_2 #intro_2 {
+	text-align: center;
+	font-family: Montserrat;
+	font-weight: bold;
+	font-size: 25px;
+	color: #342D60;
+}
+#pez_11 {
+	grid-column: 7/9;
+	grid-row: 4/5;
+	width: 15vw;
+	height: 25vh;
+	animation: flotar 16s ease-in-out infinite;
+}
+#pez_12 {
+	grid-column: 3/4;
+	grid-row: 4/5;
+	width: 12vw;
+	height: 18vh;
+	animation: flotar 7s ease-in-out infinite;
+}
+#burbuja_intro2 {
+	grid-column: 5/6;
+	grid-row: 5/6;
+	width: 5vw;
+	height: 10vh;
+}
+#burbuja_intro3 {
+	grid-column: 5/6;
+	grid-row: 4/5;
+	width: 3vw;
+	height: 6vh;
+	margin: 60px;
+	margin-top: 80px;
+}
+
+#rayananta {
+	grid-column: 8/10;
+	grid-row: 1/2;
+	width: 20vw;
+	height: 35vh;
+	animation: flotar 8s ease-in-out infinite;
+}
+
+/*----------Intro 2---------*/
+
+/*------Carrusel------ */ 
+
+#segunda #carrusel {
+	height: 100vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+}
+
+
+.animaciones #bolsa {
+	animation: flotar 9s ease-in-out infinite;
+	grid-column: 9/10;
+	grid-row: 2/5;
+	width: 10vw;
+	height: 30vh;
+}
+.animaciones #botella {
+	animation: flotar 12s ease-in-out infinite;
+	grid-column: 2/3;
+	grid-row: 3/5;
+	width: 10vw;
+	height: 20vh;
+}
+.animaciones #lata {
+	animation: flotar 9s ease-in-out infinite;
+	grid-column: 2/4;
+	grid-row: 8/10;
+	width: 15vw;
+	height: 15vh;
+}
+.animaciones #pez_1 {
+	animation: flotar 5s ease-in-out infinite;
+	grid-column: 8/9;
+	grid-row: 8/9;
+	width: 7vw;
+	height: 10vh;
+	
+}
+.animaciones #pez_2 {
+	width: 5vw;
+  height: auto;
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  justify-self: start;
+  align-self: end;
+  transform: scaleX(1);
+  transition: transform 0.3s ease;
+	
+}
+.animaciones #rayamanta {
+	width: 7vw;
+  height: auto;
+  grid-column: 1 / 2;
+  grid-row: 8 / 7;
+  justify-self: start;
+  align-self: end;
+  transform: scaleX(1);
+  transition: transform 0.3s ease;
+}
+
+#carrusel #carrusel_cont {
+  width: 80%;
+  height: 85%;
+  overflow: hidden; 
+  position: relative;
+  display: flex;
+	border-radius: 20px;	
+}
+#izquierda {
+  position: absolute;
+  top: 50%;
+  left: 25px;
+  transform: translateY(-50%);
+  z-index: 20;
+  width: 45px;
+  height: 45px;
+  background: rgba(255,255,255,0.7);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+}
+#carrusel_cont #tira {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  transition: transform 0.5s ease;
+	
+}
+
+#a {
+	min-width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	border-radius: 20px;
+	
+}
+#b {
+  min-width: 100%; 
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+	border-radius: 20px;
+	
+}
+#c {
+  min-width: 100%; 
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+	border-radius: 20px;
+	
+}
+#d {
+  min-width: 100%; 
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+	border-radius: 20px;
+	
+}
+#e {
+  min-width: 100%; 
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+	border-radius: 20px;
+	
+}
+#f {
+  min-width: 100%; 
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+	border-radius: 20px;
+	
+}
+#g {
+  min-width: 100%; 
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+	border-radius: 20px;
+	
+}
+#derecha {
+  position: absolute;
+  top: 50%;
+  right: 25px;
+  transform: translateY(-50%);
+  z-index: 20;
+  width: 45px;
+  height: 45px;
+  background: rgba(255,255,255,0.7);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+}
+.carr {
+	max-width: 400px;
+	max-height: 350px;
+	width: 100%;
+	height: auto;
+	margin-top: 10%;
+	animation: flotar 4s ease-in-out infinite;
+}
+.ubicacion {
+	width: 50%;
+	height: 100%;
+	 
+}
+.usel {
+	width: 90%;
+	height: 60%;
+	font-size: medium;
+	text-align: center;
+	font-family: Montserrat;
+	color: #FFFFFF;
+	margin-left: 5%;
+	
+}
+.subtitulo_2 {
+	width: 100%;
+	height: 20%;
+	text-align: center;
+	font-size: medium;
+	font-family: MuseoModerno;
+	color: #FFFFFF;
+	font-weight: bolder;
+	margin-top: 20%;
+}
+/*------Carrusel------ */
+/*----------tarjetas---------*/
+#segunda #flora {
+	width: 100vw;
+	height: 100vh;
+	margin-top: 17%;
+}
+#reno {
+	width: calc(100%/3);
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	float: left;
+}
+#img_reno {
+	width: 85%;
+	height: 75%;
+	background-color: rgba(175,161,203,0.75);
+	border-radius: 20px;
+	transition: transform 0.4s ease;
+}
+#img_reno:hover {
+	transform: scale(1.05);
+}
+
+
+#cerebro {
+	width: calc(100%/3);
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	float: left;
+}
+#img_cerebro {
+	width: 85%;
+	height: 75%;
+	background-color: rgba(175,161,203,0.75);
+	border-radius: 20px;
+	transition: transform 0.4s ease;
+}
+#img_cerebro:hover {
+	transform: scale(1.05);
+}
+
+#esponja {
+	width: calc(100%/3);
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	float: left;
+}
+#img_esponja {
+	width: 85%;
+	height: 75%;
+	border-radius: 20px;
+	background-color: rgba(175,161,203,0.75);
+	transition: transform 0.4s ease;
+}
+#img_esponja:hover {
+	transform: scale(1.05);
+}
+.fade {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  transition: opacity 2s ease, transform 1.3s ease;
+}
+
+.fade.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.coral_12 {
+	width: 100%;
+	height: auto;
+	max-width: 300px;
+	max-height: 300px;
+	margin-left: 15%;
+	margin-top: 10%;
+}
+.flor {
+	width: 80%;
+	height: 50%;
+	text-align: center;
+	margin-left: 10%;
+	font-family: Montserrat;
+}
+.subtitulo {
+	text-align: center;
+	font-family: MuseoModerno;
+}
+/*----------tarjetas---------*/
+/*----------html 3---------*/
+
+#tercera {
+	width: 100vw;
+	height: 400vh;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url(../img/fondo.png);
+}
+/*----------html 3---------*/
+/*----------ods---------*/
+#tercera #ods {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	flex-wrap: wrap;
+}
+#img_ods {
+	width: 100vw;
+	height: 40vh;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+}
+
+#ods_14 {
+	width: 250px;
+	height: 250px;
+	animation: flotar 16s ease-in-out infinite;
+}
+#texto_ods {
+	width: 100vw;
+	height: 30vh;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-bottom: 15vh;
+}
+.ods_txt {
+    width: 50vw;
+	height: 20vh;
+	text-align: center;
+	font-family: Montserrat;
+	font-weight: bold;
+	font-size: 15px;
+	color: #342D60;
+	margin-right: 20px;
+	padding-bottom: 30px;
+}
+/*----------ods---------*/
+/*----------2020---------*/
+#tercera #scope {
+	width: 100vw;
+	height: 150vh;
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	padding-top: 20vh;
+	overflow: hidden;
+	position: relative;
+	margin-bottom: 30vh;
+}
+#texto_scope {
+	width: 50vw;
+	height: 150vh;
+	padding-top: 18%;
+}
+#dos020_txt {
+	width: 80%;
+	height: 50%;
+	text-align: center;
+	margin-left: 10%;
+	font-family: Montserrat;
+	color: #FFFFFF;
+	font-size: 20px;
+}
+#buzo_1 {
+position: absolute;
+  top: 10%;
+  left: 15%; 
+  transform: translate(-50%, 0); 
+  transition: transform 0.2s ease-out; 
+}
+#gancho {
+	grid-column: 10/11;
+	grid-row: 5/7;
+	width: 13vw;
+	height: 16vh;
+	animation: flotar 5s ease-in-out infinite;
+}
+#estrella {
+	grid-column: 5/7;
+	grid-row: 8/10;
+	width: 10vw;
+	height: 13vh;
+	animation: flotar 12s ease-in-out infinite;
+}
+#bolsa_16 {
+	grid-column: 9/11;
+	grid-row: 7/10;
+	width: 13vw;
+	height: 18vh;
+	animation: flotar 7s ease-in-out infinite;
+}
+#botella_16 {
+	grid-column: 4/5;
+	grid-row: 7/8;
+	width: 13vw;
+	height: 18vh;
+	animation: flotar 4s ease-in-out infinite;
+}
+#lata_16 {
+	grid-column: 9/10;
+	grid-row: 3/5;
+	width: 11vw;
+	height: 10vh;
+	animation: flotar 9s ease-in-out infinite;
+}
+#botella_17 {
+	grid-column: 4/5;
+	grid-row: 2/3;
+	width: 12vw;
+	height: 18vh;
+	animation: flotar 3s ease-in-out infinite;
+}
+
+/*----------2020---------*/
+/*----------2025---------*/
+#tercera #manual {
+	width: 100vw;
+	height: 100vh;
+	display:flex;
+	margin-top: 15vh;
+	justify-content: center;
+	align-content: center;
+	overflow: hidden;
+	position: relative;
+}
+#manual_texto {
+	width: 50vw;
+	height: 100vh;
+	padding-top: 18%; 
+}
+#dos025_txt {
+	width: 80%;
+	height: 50%;
+	text-align: center;
+	margin-left: 10%;
+	font-family: Montserrat;
+	color: #FFFFFF;
+	font-size: 20px;
+}
+#buzo_2 {
+  position: absolute;
+  top: 10%;
+  left: 80%; 
+  transform: translate(-50%, 0); 
+  transition: transform 0.2s ease-out;
+	
+}
+
+.subtitulos_3 {
+	text-align: center;
+	font-family: MuseoModerno;
+	color: #FFFFFF;
+}
+
+/*----------2025---------*/
+/*----------animaciones---------*/
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-30px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
